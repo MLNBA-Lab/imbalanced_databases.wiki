@@ -1,5 +1,5 @@
 https://smote-variants.readthedocs.io/en/latest/installation.html
-最好是通过
+最好是安装GitHub最新的，不要通过pip安装，pip安装的比较老，有坑
 Clone from GitHub
 
 ```bash
